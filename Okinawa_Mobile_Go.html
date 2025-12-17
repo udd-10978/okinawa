@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>沖繩自駕行程 - 手機導航版</title>
+    <style>
+        :root {
+            --primary-color: #007AFF;
+            --bg-color: #F2F2F7;
+            --card-bg: #FFFFFF;
+            --accent-color: #FF3B30;
+            --text-dark: #1C1C1E;
+            --text-gray: #8E8E93;
+        }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 15px;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1 { font-size: 22px; text-align: center; margin-bottom: 5px; color: var(--primary-color); }
+        .date-badge { text-align: center; font-size: 14px; color: var(--text-gray); margin-bottom: 20px; }
+        
+        /* 日期區段 */
+        .day-section { margin-bottom: 25px; }
+        .day-title { 
+            font-size: 18px; 
+            font-weight: bold; 
+            padding: 10px 15px; 
+            background: var(--primary-color); 
+            color: white; 
+            border-radius: 10px 10px 0 0;
+        }
+
+        /* 行程卡片 */
+        .card-container { 
+            background: var(--card-bg); 
+            border-radius: 0 0 10px 10px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            padding: 10px;
+        }
+        .item { 
+            display: flex; 
+            padding: 15px 5px; 
+            border-bottom: 1px solid #E5E5EA;
+        }
+        .item:last-child { border-bottom: none; }
+        
+        /* 時間欄 */
+        .time { width: 65px; font-weight: 600; font-size: 15px; color: var(--primary-color); padding-top: 2px; }
+        
+        /* 內容欄 */
+        .content { flex: 1; padding-left: 5px; }
+        .title { font-size: 16px; font-weight: bold; margin-bottom: 5px; display: block; }
+        .desc { font-size: 14px; color: #48484A; line-height: 1.4; margin-bottom: 10px; }
+
+        /* 導航按鈕 */
+        .map-btn {
+            display: inline-flex;
+            align-items: center;
+            background-color: #F2F2F7;
+            color: var(--primary-color);
+            padding: 8px 12px;
+            border-radius: 6px;
+            text-decoration: none
